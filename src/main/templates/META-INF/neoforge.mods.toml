@@ -8,7 +8,7 @@ issueTrackerURL="https://github.com/the-rusty-shackleford/minecraft-trailblazer/
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="Rusty Shackleford, nfx"
+authors="Chunkworks"
 description='''
 The Trailblazer: a four-door pickup for Vanilla Wheels. Four seats, a
 double-wide chest in the bed, a dash with a speedometer and a fuel gauge,

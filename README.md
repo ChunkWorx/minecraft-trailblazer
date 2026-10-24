@@ -48,7 +48,7 @@ back.
 
 ## How it is made
 
-`devtools/art/preview/trailblazer.bbmodel` is an approved cosmetic derivative of nfx's
+`devtools/art/preview/trailblazer.bbmodel` is an approved cosmetic derivative of the original
 Blockbench project. The original is preserved in `devtools/art/reference/`, with its
 attribution and checksums. Shaped bonnet, continuous dark arches, recessed rims, restrained cage and bumper chamfers, and coherent metal and rubber shades. The original knobby tyre geometry remains.
 
@@ -142,7 +142,7 @@ The approved cosmetic derivative ships with Vanilla Wheels 1.7.0 and Luminance 1
 
 ## Licence
 
-AGPL-3.0-or-later. Copyright 2026 Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright 2026 Chunkworks.
 
 ## Night and collision playtests
 

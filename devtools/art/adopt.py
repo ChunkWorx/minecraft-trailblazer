@@ -2,8 +2,8 @@
 
 Run with --appearance-only. The released profile and original model are retained in
 reference/. The profile is checked before import and is never regenerated from artwork.
-This preserves nfx's rig and the existing gameplay while allowing deliberate art edits.
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+This preserves the original rig and the existing gameplay while allowing deliberate art edits.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 from __future__ import annotations
 
@@ -30,7 +30,7 @@ FACTORY = "#%02x%02x%02x" % PREVIEW_TINT
 
 WHEEL_GROUP = "wheel_0_left"
 CHEST_GROUP = "trunk_chest"
-# A rider's attachment point sits this far (mesh units) above the cushion: nfx's placement, found in
+# A rider's attachment point sits this far (mesh units) above the cushion: the original placement, found in
 # game -- the game puts a player's feet 0.6 blocks under the attachment and the sitting pose the hips
 # 12 units over the feet, so the body lands on the cushion; anything more floats the rider.
 SEAT_LIFT = 0.4

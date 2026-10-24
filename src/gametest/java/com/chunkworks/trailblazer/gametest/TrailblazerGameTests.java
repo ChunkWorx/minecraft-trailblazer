@@ -1,6 +1,6 @@
 /*
  * The Trailblazer - a pickup for Vanilla Wheels.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -171,7 +171,7 @@ public final class TrailblazerGameTests {
     public void aHillsideOfOneBlockRisersIsClimbedAtAnAngle(GameTestHelper helper) {
         layFloor(helper);
         layStaircase(helper, 2, false);
-        // Fifteen degrees off the risers' normal, so a nose corner meets each riser first (Rusty:
+        // Fifteen degrees off the risers' normal, so a nose corner meets each riser first (the report:
         // "the car keeps getting stuck on 1 block slopes when approached from angles, with corners
         // being the most extreme case").
         Vehicle v = truck(helper, 4.5, 4.0);

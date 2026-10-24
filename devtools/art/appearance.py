@@ -1,6 +1,6 @@
 """Appearance-only import boundaries for the approved cosmetic derivatives.
 
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 
 from __future__ import annotations

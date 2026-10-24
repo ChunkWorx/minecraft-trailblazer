@@ -1,6 +1,6 @@
 /*
  * Trailblazer - a vehicle for Vanilla Wheels.
- * Copyright (C) 2026 Rusty Shackleford and nfx
+ * Copyright (C) 2026 Chunkworks
  *
  * This program is free software: you can redistribute it and/or modify it
  * under the terms of the GNU Affero General Public License as published by
@@ -143,7 +143,7 @@ public final class TrailblazerPlaytest {
 
     /**
      * Every frame of a run: where the camera is, where the driver's eye is, and how far apart, so
-     * a frame-to-frame jump of the camera (Rusty: "the screen keeps stuttering as if the camera
+     * a frame-to-frame jump of the camera ("the screen keeps stuttering as if the camera
      * keeps glitching perspectives") is a number in the log, not an impression.
      */
     @SubscribeEvent
@@ -173,7 +173,7 @@ public final class TrailblazerPlaytest {
         }
         Minecraft mc = Minecraft.getInstance();
         if (!muted) {
-            // Silent from the first tick, before the title music: Rusty listens to music while these run.
+            // Silent from the first tick, before the title music: someone may be listening to music while these run.
             mc.options.getSoundSourceOptionInstance(net.minecraft.sounds.SoundSource.MASTER).set(0.0);
             muted = true;
         }

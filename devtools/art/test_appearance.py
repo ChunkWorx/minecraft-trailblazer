@@ -3,7 +3,7 @@
 Partitions: cube versus polygon UVs; reversed bounds; invalid/nonfinite UVs;
 explicit/missing import mode; unchanged versus altered gameplay contract;
 first/repeated export; original opaque atlas pixels; retained rig groups and tyre geometry.
-Copyright 2026 Rusty Shackleford and nfx. SPDX-License-Identifier: AGPL-3.0-or-later.
+Copyright 2026 Chunkworks. SPDX-License-Identifier: AGPL-3.0-or-later.
 """
 
 from __future__ import annotations
