@@ -59,7 +59,7 @@ and lowered the fenders onto them, and it was plainly better than the generator'
 slabs; his file is the source as it is (D-0003), split by `adopt.py`, with the protocol
 reading Blockbench 5's groups list and a factory paint colour so the game shows the
 preview's blue, and one glare on the windshield. Rusty's reference image and the friend's
-file as received are kept outside the repo at `/home/rusty/Code/minecraft mods/tools/reference/`.
+file as received are kept outside the repo at `/home/rusty/Code/chunkworx/tools/reference/`.
 Any change to the truck is made in Blockbench and adopted; nothing generates it.
 
 1.4.0 (2026-09-10): the friend's file replaced by Rusty's rescaled one (4.64 long, 2.65
